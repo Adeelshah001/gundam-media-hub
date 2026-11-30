@@ -287,6 +287,9 @@
       filter: drop-shadow(0 2px 10px rgba(0, 0, 0, 0.6));
       transition: opacity 0.3s ease;
     }
+    .item-card__face .item-card__logo--invert {
+      filter: invert(1) drop-shadow(0 2px 10px rgba(0, 0, 0, 0.6));
+    }
     .item-card__title-overlay {
       position: absolute;
       left: 50%;
@@ -1473,7 +1476,7 @@ One hub.</h2>
         // already shows the title.
         if (currentCatalog === 'games' || currentCatalog === 'discs') {
           const overlay = c.logoUrl
-            ? `<img src="${escapeHtml(c.logoUrl)}" alt="" loading="lazy" decoding="async" class="item-card__logo" data-title="${escapeHtml(loc(c, 'title'))}">`
+            ? `<img src="${escapeHtml(c.logoUrl)}" alt="" loading="lazy" decoding="async" class="item-card__logo${c.logoInvert ? ' item-card__logo--invert' : ''}" data-title="${escapeHtml(loc(c, 'title'))}">`
             : `<span class="item-card__title-overlay">${escapeHtml(loc(c, 'title'))}</span>`;
           return fallback + `<img src="${escapeHtml(c.coverUrl)}" alt="" loading="lazy" decoding="async" class="img-fb item-card__cover--blur">${overlay}`;
         }

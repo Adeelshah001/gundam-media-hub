@@ -391,7 +391,8 @@
     "unverified": [
       "Whether the Deluxe Edition is currently purchasable on the US PlayStation Store is UNVERIFIED (conflicting evidence) — needs a live storefront check."
     ],
-    "coverUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202110/1516/E9KUroj85R1W0N86rHqs8mtd.png"
+    "coverUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202110/1516/E9KUroj85R1W0N86rHqs8mtd.png",
+    "logoUrl": "https://bocf.ggame.jp/images/common/logo_gbocf.png"
   },
   {
     "id": "maxiboost-on",

@@ -183,7 +183,7 @@
       "Release date reported as both 28 and 29 Sep 2017 (UNVERIFIED which is canonical).",
       "Online server status UNVERIFIED — no shutdown found and no 2026 liveness proof; versus modes are online-only on console."
     ],
-    "coverUrl": "https://image.api.playstation.com/cdn/UP0700/CUSA08790_00/M7yhDEE3OpagZox4mevaMrmiSsWStIne.png",
+    "coverUrl": "https://cdn2.steamgriddb.com/hero/05d0c252da9c5202672fe372a1894ade.png",
     "logoUrl": "https://cdn2.steamgriddb.com/logo/e89de415588d5a102147a9a0083bf1c3.png"
   },
   {
@@ -314,7 +314,7 @@
       "PS5 release date (Jan 2021) UNVERIFIED from a primary storefront.",
       "No cross-play between PlayStation and Steam versions — widely reported, UNVERIFIED from a primary source."
     ],
-    "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1367080/header.jpg",
+    "coverUrl": "https://cdn2.steamgriddb.com/hero/026e4ab9d68f3537b91f1930471a999c.png",
     "logoUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1367080/logo.png"
   },
   {
@@ -511,7 +511,7 @@
     "unverified": [
       "Current PlayStation Store US listing UNVERIFIED — no direct PS Store page was fetched."
     ],
-    "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/738530/header.jpg",
+    "coverUrl": "https://cdn2.steamgriddb.com/hero/99e7e6ce097324aceb45f98299ceb621.png",
     "logoUrl": "https://cdn2.steamgriddb.com/logo/419345a4c56c55ba30671ab8c25d2a73.png"
   },
   {
@@ -572,7 +572,7 @@
       "Online co-op activity not independently verified; no shutdown announced as of 16 Nov 2026.",
       "Xbox Game Pass availability UNVERIFIED — do not assume."
     ],
-    "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/824550/header.jpg",
+    "coverUrl": "https://cdn2.steamgriddb.com/grid/6af9f396ab21389b71bb8891dd778ab1.png",
     "logoUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/824550/logo.png"
   },
   {
@@ -603,7 +603,7 @@
       "North American release is Steam-digital-only. Console versions are Asia-English imports (excluded here).",
       "Single-player tactical RPG; no server question."
     ],
-    "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/728530/header.jpg",
+    "coverUrl": "https://cdn2.steamgriddb.com/grid/10b7e32d53a7b035f110adcdf67e2962.png",
     "logoUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/728530/logo.png"
   },
   {
@@ -676,7 +676,7 @@
       "Steam version is worldwide; console versions are Asia-English imports (excluded here).",
       "Crossover strategy RPG featuring Gundam series alongside other mecha franchises."
     ],
-    "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/898750/header.jpg",
+    "coverUrl": "https://cdn2.steamgriddb.com/hero/344b2963fb2a6c84b84b2ca075c76c68.png",
     "logoUrl": "https://cdn2.steamgriddb.com/logo/3ef2314af7d08064284fcb405833f84f.png"
   },
   {
@@ -727,7 +727,7 @@
       "Release date reported as 27/28 Aug 2025.",
       "Canada console presence UNVERIFIED."
     ],
-    "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1909950/0140613381aeca94a47c0edc87d3056e059b8abc/header.jpg",
+    "coverUrl": "https://cdn2.steamgriddb.com/hero/1de7d457e8fc227d537c9d1699016e57.png",
     "logoUrl": "https://cdn2.steamgriddb.com/logo/1789a75b38720bbf6030820b4c5c4237.png"
   }
 ]

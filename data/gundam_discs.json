@@ -32,7 +32,7 @@
   {
     "id": "watch-gundam-x",
     "title": "After War Gundam X",
-    "coverUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/6f/AFTERWARGUNDAMXPOSTER.jpg/250px-AFTERWARGUNDAMXPOSTER.jpg",
+    "coverUrl": "https://image.tmdb.org/t/p/original/8KA2vyWclrg3JVIh2PmGpjy37oG.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/original/slI6oUz6u4KQ0T17DGQwexwJTU2.png",
     "type": "stream",
     "format": "Streaming",
@@ -101,7 +101,7 @@
   {
     "id": "watch-build-divers",
     "title": "Gundam Build Divers",
-    "coverUrl": "https://image.tmdb.org/t/p/w220_and_h330_face/xncxq5xi391TNVdo9wMRWruY0C.jpg",
+    "coverUrl": "https://image.tmdb.org/t/p/original/cFk6VBfcWp6hm1NdbNflhvTT4uk.jpg",
     "logoUrl": "https://gundam-official.com/media/GBD_logo_rgb_c96f372226/GBD_logo_rgb_c96f372226.png",
     "type": "stream",
     "format": "Streaming",
@@ -213,7 +213,7 @@
   {
     "id": "watch-build-fighters",
     "title": "Gundam Build Fighters",
-    "coverUrl": "https://image.tmdb.org/t/p/w300_and_h450_face/dzvm78n4yOmeO2FdtD2aAbjDTuG.jpg",
+    "coverUrl": "https://image.tmdb.org/t/p/original/tFKUljC0GQ0gsIADWlKi7kMFc6N.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/original/vpHzyqxqpYdgSxWuaJpwenvTABV.png",
     "type": "stream",
     "format": "Streaming",
@@ -298,7 +298,7 @@
   {
     "id": "watch-endless-waltz",
     "title": "Gundam Wing: Endless Waltz",
-    "coverUrl": "https://image.tmdb.org/t/p/w300_and_h450_face/xbnN0pQwbveJnMi7xKkUEX8rjbr.jpg",
+    "coverUrl": "https://image.tmdb.org/t/p/original/sUT3pqxi5eWSeqUXn8jjqiqHUbH.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/original/iuoNm58qZoJrQnUxyC53TX08hsR.png",
     "type": "stream",
     "format": "Streaming",
@@ -380,13 +380,13 @@
     "notes": [
       "6-episode Unreal Engine 5 CG series from the Zeon side of the European front, late in the One Year War. Directed by Erasmus Brosdau; Sunrise and SAFEHOUSE. A Netflix exclusive, released October 17, 2024."
     ],
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/6/6b/GundamRequiemForVengeancePoster.jpg/500px-GundamRequiemForVengeancePoster.jpg",
+    "coverUrl": "https://image.tmdb.org/t/p/original/pic7BWlAmmJw2xrnTE217xqY76c.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/original/y1JggbASAFXf7Vmzuzr170glM6a.png"
   },
   {
     "id": "watch-g-gundam",
     "title": "Mobile Fighter G Gundam",
-    "coverUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/6c/MobileFighterGGundamPoster.jpg/250px-MobileFighterGGundamPoster.jpg",
+    "coverUrl": "https://image.tmdb.org/t/p/original/bjbs17a1vLt8wp2zvgAte7tHVt0.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/original/soIauLbQjiHIFSFT8fWExnAiQQe.png",
     "type": "stream",
     "format": "Streaming",
@@ -442,7 +442,7 @@
   {
     "id": "watch-gundam-1979",
     "title": "Mobile Suit Gundam",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/d/d5/MOBILESUITGUNDAMPoster.jpg",
+    "coverUrl": "https://image.tmdb.org/t/p/original/nPNeBYgNjRtMghlcdPaP74Prk6k.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/original/3H9BR26HsqCqgrC6iIKi872PXOw.png",
     "type": "stream",
     "format": "Streaming",
@@ -494,7 +494,7 @@
   {
     "id": "watch-00",
     "title": "Mobile Suit Gundam 00",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/2/21/MobileSuitGundam00Poster.jpg",
+    "coverUrl": "https://image.tmdb.org/t/p/original/wkiyvySDSRQQCa28UwN7XNKaYg8.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/original/twSaGE9URB3bsTZJ9cCdsPBksOU.png",
     "type": "stream",
     "format": "Streaming",
@@ -563,7 +563,7 @@
   {
     "id": "watch-trailblazer",
     "title": "Mobile Suit Gundam 00: Awakening of the Trailblazer",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/c/c3/Awakening_of_the_Trailblazer.jpg",
+    "coverUrl": "https://image.tmdb.org/t/p/original/v7ha9Qwc5pCAvS5mMVjOPHCQVR5.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/original/lvPpmFroZgn5EPXuv6aIcLLlOo.png",
     "type": "stream",
     "format": "Streaming",
@@ -612,7 +612,7 @@
   {
     "id": "watch-age",
     "title": "Mobile Suit Gundam AGE",
-    "coverUrl": "https://image.tmdb.org/t/p/w300_and_h450_face/ApcwLXh9JOf3B5gl4i2Gna9ssc1.jpg",
+    "coverUrl": "https://image.tmdb.org/t/p/original/c7wlf418G7tPNcV8Cr7KZGDP3Yr.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/original/qxNptsSbK2MXXj0StGukDVLaZbU.png",
     "type": "stream",
     "format": "Streaming",
@@ -653,7 +653,7 @@
   {
     "id": "watch-gquuuuuux",
     "title": "Mobile Suit Gundam GQuuuuuuX",
-    "coverUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/8f/Mobile_Suit_Gundam_GQuuuuuuX_key_visual.jpg/250px-Mobile_Suit_Gundam_GQuuuuuuX_key_visual.jpg",
+    "coverUrl": "https://image.tmdb.org/t/p/original/nTkvSoz9cj7WIrXsx2K7kGrpe78.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/original/5WktrzQiKg4oW3mIhJ2M5pH01s8.png",
     "type": "stream",
     "format": "Streaming",
@@ -696,7 +696,7 @@
   {
     "id": "watch-hathaway",
     "title": "Mobile Suit Gundam Hathaway",
-    "coverUrl": "https://image.tmdb.org/t/p/w300_and_h450_face/6gw8onh4FKsruBA7Oouv01EFxzn.jpg",
+    "coverUrl": "https://image.tmdb.org/t/p/original/b9UDGZHrw1ZKirvQv4cClP31d1y.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/original/vKZVPhu16j9CDHn2dfFBDmAzq9C.png",
     "type": "stream",
     "format": "Streaming",
@@ -736,7 +736,7 @@
   {
     "id": "watch-hathaway-film-2",
     "title": "Mobile Suit Gundam Hathaway: The Sorcery of Nymph Circe",
-    "coverUrl": "https://gundam-official.com/media/hathaway2_FIX_EN_9bb64a157a/hathaway2_FIX_EN_9bb64a157a.jpg",
+    "coverUrl": "https://image.tmdb.org/t/p/original/yLvgu0ObBqYAFOOFY4oLQAv0oh.jpg",
     "logoUrl": "https://en.gundam-official.com/hathaway/assets/img/top/logo_hathaway_en.svg",
     "type": "stream",
     "format": "Streaming",
@@ -773,7 +773,7 @@
   {
     "id": "watch-gundam-i",
     "title": "Mobile Suit Gundam I",
-    "coverUrl": "https://image.tmdb.org/t/p/w300_and_h450_face/kzyMAqagPK6wuvDzA5FeJU6n71Y.jpg",
+    "coverUrl": "https://image.tmdb.org/t/p/original/wR8As2NzDIXDjZf1tMOReTi9lSC.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/original/3H9BR26HsqCqgrC6iIKi872PXOw.png",
     "type": "stream",
     "format": "Streaming",
@@ -815,7 +815,7 @@
   {
     "id": "watch-gundam-ii",
     "title": "Mobile Suit Gundam II: Soldiers of Sorrow",
-    "coverUrl": "https://image.tmdb.org/t/p/w300_and_h450_face/i1J5u0bhbcCghFWnwmvsTi5RzQf.jpg",
+    "coverUrl": "https://image.tmdb.org/t/p/original/aWBtTODZp98cGQLLOU4mKeBvc1d.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/original/wKvIjvYZZwb9wkOiM5VUQkH0R55.png",
     "type": "stream",
     "format": "Streaming",
@@ -850,7 +850,7 @@
   {
     "id": "watch-gundam-iii",
     "title": "Mobile Suit Gundam III: Encounters in Space",
-    "coverUrl": "https://image.tmdb.org/t/p/w300_and_h450_face/lXeLWEuUV5dVIhHmQt5z5RyawT4.jpg",
+    "coverUrl": "https://image.tmdb.org/t/p/original/jxJrOOGtKNL3Is8UXRd3ZWMDjIJ.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/original/3sGZjbyopB5OWVvulKdNKFXunbO.png",
     "type": "stream",
     "format": "Streaming",
@@ -885,7 +885,7 @@
   {
     "id": "watch-narrative",
     "title": "Mobile Suit Gundam Narrative",
-    "coverUrl": "https://image.tmdb.org/t/p/w300_and_h450_face/rX0jSZIPbCRL1Qg7kM1gI88L9Hw.jpg",
+    "coverUrl": "https://image.tmdb.org/t/p/original/oOq8Op8HnUFY5BhJiryC2ND8qRw.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/original/wrz1IhJMpVdO2AmHLMbO8mOr8ei.png",
     "type": "stream",
     "format": "Streaming",
@@ -955,7 +955,7 @@
   {
     "id": "watch-seed",
     "title": "Mobile Suit Gundam SEED",
-    "coverUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a1/MobileSuitGundamSEEDPoster.jpg/250px-MobileSuitGundamSEEDPoster.jpg",
+    "coverUrl": "https://image.tmdb.org/t/p/original/vWd7NGaLOir2XopsgGdbDJnIgQu.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/original/Rn2d1IWrPlNXNkNrSkKO21YbcX.png",
     "type": "stream",
     "format": "Streaming",
@@ -1233,7 +1233,7 @@
       "Region-free status UNVERIFIED (blu-ray.com).",
       "The UK Anime Limited 4K edition is a different product — do not confuse."
     ],
-    "coverUrl": "https://mediacdn.aent-m.com/prod-img/500/01/4488701-3516778.jpg?ae=4621895150",
+    "coverUrl": "https://image.tmdb.org/t/p/original/aVqV6BbW6kZSKY2jKJtTtjIl49T.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/original/ntWbok7yga0FOHpHPLHUWCBpGvX.png",
     "discFormat": "4K Ultra HD",
     "discTitle": "Mobile Suit Gundam SEED Freedom — SteelBook",
@@ -1246,7 +1246,7 @@
   {
     "id": "watch-seed-freedom-zero",
     "title": "Mobile Suit Gundam SEED FREEDOM ZERO",
-    "coverUrl": "https://i.ytimg.com/vi/FEeahlHaGyk/maxresdefault.jpg",
+    "coverUrl": "https://image.tmdb.org/t/p/original/5xXhbqYy7m5csPgsPydUotDlJJs.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/original/cpAMlMsDKQj8HBRw9lxINKoXbbt.png",
     "type": "stream",
     "format": "Streaming",
@@ -1268,7 +1268,7 @@
   {
     "id": "watch-unicorn-re0096",
     "title": "Mobile Suit Gundam Unicorn RE:0096",
-    "coverUrl": "https://image.tmdb.org/t/p/w300_and_h450_face/unGyvP0EGK1LMkDOJRHFUOHKO3p.jpg",
+    "coverUrl": "https://image.tmdb.org/t/p/original/xgH1ZzU1pOq7E7JwYQYIRz6Uep3.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/original/3uPxsJYlwGDwOhSknnvqo30RcLT.png",
     "type": "stream",
     "format": "Streaming",
@@ -1327,7 +1327,7 @@
   {
     "id": "watch-wing",
     "title": "Mobile Suit Gundam Wing",
-    "coverUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e1/MobileSuitGundamWingPoster.jpg/250px-MobileSuitGundamWingPoster.jpg",
+    "coverUrl": "https://image.tmdb.org/t/p/original/nsxRbgm7wRVNPhI4m1eeMZsmWGY.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/original/giC0NigcXaiYVM78cOshP2rRgdG.png",
     "type": "stream",
     "format": "Streaming",
@@ -1427,7 +1427,7 @@
       "Subtitled only on Crunchyroll (audio Japanese, English subtitles). Crunchyroll names the title 'Mobile Suit Zeta Gundam: ZZ'.",
       "Verified in stock at Barnes & Noble on a live fetch, 16 Nov 2026 (remaining stock; in-print status not confirmed)."
     ],
-    "coverUrl": "https://m.media-amazon.com/images/I/51NrjFPTBVL._SL1500_.jpg",
+    "coverUrl": "https://image.tmdb.org/t/p/original/srms5838N0xnXJkMCkpq5qjEoRM.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/original/rBTnCZQQoxTmGo2gxPcVMPRhp7v.png",
     "discFormat": "Blu-ray",
     "discTitle": "Mobile Suit Gundam ZZ — Collection 2",
@@ -1443,7 +1443,7 @@
   {
     "id": "watch-chars-counterattack",
     "title": "Mobile Suit Gundam: Char's Counterattack",
-    "coverUrl": "https://image.tmdb.org/t/p/w300_and_h450_face/8I8gWpTtzMLt2lBlBoS7lM436nA.jpg",
+    "coverUrl": "https://image.tmdb.org/t/p/original/zzVTkEALWS4WEy7xuEfyS3UxoXq.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/original/n5LOcYdDLSRDQSr9PosZCuM5XDx.png",
     "type": "stream",
     "format": "Streaming",
@@ -1581,7 +1581,7 @@
       "In-print status NOT distributor-confirmed; a forum post called it the only Gundam title still in print [UNVERIFIED].",
       "Google Play and Fandango at Home listings for this film could not be confirmed from Canada (geo-blocked) — US availability unconfirmed."
     ],
-    "coverUrl": "https://mediacdn.aent-m.com/prod-img/500/62/4354362-3197556.jpg",
+    "coverUrl": "https://image.tmdb.org/t/p/original/xObin6alkEWssPUfUNAHenbMapm.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/original/qY33NOTlIJlEmdqAVKn9A33jEkD.png",
     "discFormat": "Blu-ray",
     "discTitle": "Mobile Suit Gundam: Cucuruz Doan's Island",
@@ -1594,7 +1594,7 @@
   {
     "id": "watch-iron-blooded-orphans",
     "title": "Mobile Suit Gundam: Iron-Blooded Orphans",
-    "coverUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/78/MobileSuitGundamIronBloodedOrphansPoster.jpg/250px-MobileSuitGundamIronBloodedOrphansPoster.jpg",
+    "coverUrl": "https://image.tmdb.org/t/p/original/i7JfdUax2YP4cPyVb6U0vJqCSSI.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/original/eQ9HL1PxNC0uqTtW7DbUxAwevN7.png",
     "type": "stream",
     "format": "Streaming",
@@ -1675,7 +1675,7 @@
   {
     "id": "watch-08th-ms-team",
     "title": "Mobile Suit Gundam: The 08th MS Team",
-    "coverUrl": "https://image.tmdb.org/t/p/w300_and_h450_face/tzr1YdnPSIWMMgyb6Uzi3f9I8p3.jpg",
+    "coverUrl": "https://image.tmdb.org/t/p/original/uJroee0AKhzc5307igV8ZlHrNJY.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/original/sXFtZ6mtDa5KgFvpYK3jKIGMFcB.png",
     "type": "stream",
     "format": "Streaming",
@@ -1716,7 +1716,7 @@
   {
     "id": "watch-witch-from-mercury",
     "title": "Mobile Suit Gundam: The Witch from Mercury",
-    "coverUrl": "https://image.tmdb.org/t/p/w300_and_h450_face/gBkDlMaAVOVMRWWlRUHhkLAhNE3.jpg",
+    "coverUrl": "https://image.tmdb.org/t/p/original/NLP0t8xg2fe8o5p5MyInYOTWXd.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/original/qENzD1ZtO7qhoad1lDjHuyKwcUp.png",
     "type": "stream",
     "format": "Streaming",
@@ -1803,7 +1803,7 @@
   {
     "id": "watch-zeta",
     "title": "Mobile Suit Zeta Gundam",
-    "coverUrl": "https://image.tmdb.org/t/p/w300_and_h450_face/dGH9LyV1UMgvbkv1WUEobcTqK5W.jpg",
+    "coverUrl": "https://image.tmdb.org/t/p/original/he7LYzqrN6BzHaGBUVvSZau3KAm.jpg",
     "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Mobile_Suit_Zeta_Gundam_Full.svg/500px-Mobile_Suit_Zeta_Gundam_Full.svg.png",
     "type": "stream",
     "format": "Streaming",
@@ -1857,7 +1857,7 @@
   {
     "id": "watch-sd-world-heroes",
     "title": "SD Gundam World Heroes",
-    "coverUrl": "https://image.tmdb.org/t/p/w300_and_h450_face/7erAYO2Uj6aKYO3BkcESbGFEs4t.jpg",
+    "coverUrl": "https://image.tmdb.org/t/p/original/dhDH1jmGPbuMwoUf1E3muSwhiFt.jpg",
     "logoUrl": "https://image.tmdb.org/t/p/original/4hWilicsj91x6eiMprAkT0T9kpg.png",
     "type": "stream",
     "format": "Streaming",

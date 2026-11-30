@@ -80,7 +80,8 @@
       "Whether a North American PS4 physical disc exists is UNVERIFIED — Bandai's page names only PS5/Switch physical pre-orders.",
       "Online co-op activity not independently verified; no shutdown announced as of 16 Nov 2026."
     ],
-    "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1672500/header.jpg"
+    "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1672500/header.jpg",
+    "logoUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1672500/logo.png"
   },
   {
     "id": "rogue-orbit",
@@ -223,7 +224,8 @@
       "Some listings show 21 May 2025 (timezone/unlock artifact).",
       "A Switch 2 compatibility note seen in one forum snippet is UNVERIFIED."
     ],
-    "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1857740/header.jpg"
+    "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1857740/header.jpg",
+    "logoUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1857740/logo.png"
   },
   {
     "id": "uc-engage",
@@ -308,7 +310,8 @@
       "PS5 release date (Jan 2021) UNVERIFIED from a primary storefront.",
       "No cross-play between PlayStation and Steam versions — widely reported, UNVERIFIED from a primary source."
     ],
-    "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1367080/header.jpg"
+    "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1367080/header.jpg",
+    "logoUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1367080/logo.png"
   },
   {
     "id": "battle-operation-3",
@@ -560,7 +563,8 @@
       "Online co-op activity not independently verified; no shutdown announced as of 16 Nov 2026.",
       "Xbox Game Pass availability UNVERIFIED — do not assume."
     ],
-    "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/824550/header.jpg"
+    "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/824550/header.jpg",
+    "logoUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/824550/logo.png"
   },
   {
     "id": "cross-rays",
@@ -590,7 +594,8 @@
       "North American release is Steam-digital-only. Console versions are Asia-English imports (excluded here).",
       "Single-player tactical RPG; no server question."
     ],
-    "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/728530/header.jpg"
+    "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/728530/header.jpg",
+    "logoUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/728530/logo.png"
   },
   {
     "id": "g-generation-eternal",
@@ -661,7 +666,8 @@
       "Steam version is worldwide; console versions are Asia-English imports (excluded here).",
       "Crossover strategy RPG featuring Gundam series alongside other mecha franchises."
     ],
-    "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/898750/header.jpg"
+    "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/898750/header.jpg",
+    "logoUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/898750/logo.png"
   },
   {
     "id": "srw-y",

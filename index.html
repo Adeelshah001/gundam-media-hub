@@ -1478,9 +1478,9 @@ One hub.</h2>
           const overlay = c.logoUrl
             ? `<img src="${escapeHtml(c.logoUrl)}" alt="" loading="lazy" decoding="async" class="item-card__logo${c.logoInvert ? ' item-card__logo--invert' : ''}" data-title="${escapeHtml(loc(c, 'title'))}">`
             : `<span class="item-card__title-overlay">${escapeHtml(loc(c, 'title'))}</span>`;
-          return fallback + `<img src="${escapeHtml(c.coverUrl)}" alt="" loading="lazy" decoding="async" class="img-fb item-card__cover--blur">${overlay}`;
+          return fallback + `<img src="${escapeHtml(c.coverUrl)}" alt="" loading="eager" decoding="async" class="img-fb item-card__cover--blur">${overlay}`;
         }
-        return fallback + `<img src="${escapeHtml(c.coverUrl)}" alt="" loading="lazy" decoding="async" class="img-fb">`;
+        return fallback + `<img src="${escapeHtml(c.coverUrl)}" alt="" loading="eager" decoding="async" class="img-fb">`;
       }
       return fallback;
     }

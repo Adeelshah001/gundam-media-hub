@@ -381,7 +381,7 @@
       "6-episode Unreal Engine 5 CG series from the Zeon side of the European front, late in the One Year War. Directed by Erasmus Brosdau; Sunrise and SAFEHOUSE. A Netflix exclusive, released October 17, 2024."
     ],
     "coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/6/6b/GundamRequiemForVengeancePoster.jpg/500px-GundamRequiemForVengeancePoster.jpg",
-    "logoUrl": "https://image.tmdb.org/t/p/original/9044mVyGnLZSwAOFl5mL35SuGfi.png"
+    "logoUrl": "https://image.tmdb.org/t/p/original/y1JggbASAFXf7Vmzuzr170glM6a.png"
   },
   {
     "id": "watch-g-gundam",
@@ -1916,6 +1916,7 @@
     "id": "watch-sangoku-soketsuden",
     "title": "SD Gundam World Sangoku Soketsuden",
     "coverUrl": "https://www.animenewsnetwork.com/thumbnails/fit750x750/cms/news.2/143818/mv-3.jpg",
+    "logoUrl": "https://gundam-official.com/media/logo_sdw_soketsuden_resize_8fcc71efe7/logo_sdw_soketsuden_resize_8fcc71efe7.png",
     "type": "stream",
     "format": "Streaming",
     "status": "Released",

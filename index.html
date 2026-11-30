@@ -1473,7 +1473,7 @@ One hub.</h2>
         // already shows the title.
         if (currentCatalog === 'games' || currentCatalog === 'discs') {
           const overlay = c.logoUrl
-            ? `<img src="${escapeHtml(c.logoUrl)}" alt="" loading="lazy" decoding="async" class="item-card__logo" data-title="${escapeHtml(loc(c, 'title'))}">`
+            ? `<img src="${escapeHtml(c.logoUrl)}" alt="" loading="lazy" decoding="async" class="item-card__logo" data-title="${escapeHtml(loc(c, 'title'))}"${c.logoScale ? ` style="transform: scale(${c.logoScale})"` : ''}>`
             : `<span class="item-card__title-overlay">${escapeHtml(loc(c, 'title'))}</span>`;
           return fallback + `<img src="${escapeHtml(c.coverUrl)}" alt="" loading="lazy" decoding="async" class="img-fb item-card__cover--blur">${overlay}`;
         }

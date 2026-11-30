@@ -676,7 +676,9 @@
       "Crossover strategy RPG featuring Gundam series alongside other mecha franchises."
     ],
     "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/898750/header.jpg",
-    "logoUrl": "https://cdn2.steamgriddb.com/logo/3ef2314af7d08064284fcb405833f84f.png"
+    "logoUrl": "https://cdn2.steamgriddb.com/logo/3ef2314af7d08064284fcb405833f84f.png",
+    "logoScale": 1.4,
+    "logoScale": 1.4
   },
   {
     "id": "srw-y",

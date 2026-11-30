@@ -23,7 +23,8 @@
     "unverified": [
       "Full North American launch UNVERIFIED — no release date announced and no App Store/Google Play listing found."
     ],
-    "coverUrl": "https://gundam-blitzorder.ggame.jp/images/localized/en/ogp.jpg"
+    "coverUrl": "https://gundam-blitzorder.ggame.jp/images/localized/en/ogp.jpg",
+    "logoUrl": "https://gundam-blitzorder.ggame.jp/images/localized/en/top/logo.webp"
   },
   {
     "id": "breaker-4",
@@ -140,7 +141,8 @@
       "A single retailer's social post claimed a Switch 2 logo — UNVERIFIED / likely erroneous.",
       "Physical/digital split per platform UNVERIFIED."
     ],
-    "coverUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2502/84dce1a62f92c2df911d171b79a819defd8ec5e1d0b69f81.png"
+    "coverUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2502/84dce1a62f92c2df911d171b79a819defd8ec5e1d0b69f81.png",
+    "logoUrl": "https://us-east-1-bandai.graphassets.com/AXzioIclSWilEjFtsMJPwz/cmpeg1mes37xs07k2ghin9d9w"
   },
   {
     "id": "gundam-versus",
@@ -354,7 +356,8 @@
     "unverified": [
       "North American launch UNVERIFIED — no launch-country list announced; Battle Operation 2 took ~14 months to reach NA after Japan."
     ],
-    "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2303000/a5a86be4fc6b62ecfe4969fd836cbbc4180f286c/header.jpg"
+    "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2303000/a5a86be4fc6b62ecfe4969fd836cbbc4180f286c/header.jpg",
+    "logoUrl": "https://bobobo-sp.ggame.jp/images/top/img_logo.webp"
   },
   {
     "id": "code-fairy",
@@ -421,7 +424,8 @@
       "No explicit publisher 'digital-only in the West' statement was found — strong retailer/blog evidence only.",
       "Online matchmaking status UNVERIFIED — no shutdown found; offline play against CPU available regardless."
     ],
-    "coverUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202006/0913/TeXq1rCfgUpptXglhNL9rLC8.png"
+    "coverUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202006/0913/TeXq1rCfgUpptXglhNL9rLC8.png",
+    "logoUrl": "https://us-east-1-bandai.graphassets.com/AXzioIclSWilEjFtsMJPwz/5ab6ofyKTliT1pf7VLrn"
   },
   {
     "id": "silver-phantom",
@@ -505,7 +509,8 @@
     "unverified": [
       "Current PlayStation Store US listing UNVERIFIED — no direct PS Store page was fetched."
     ],
-    "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/738530/header.jpg"
+    "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/738530/header.jpg",
+    "logoUrl": "https://cdn2.steamgriddb.com/logo/419345a4c56c55ba30671ab8c25d2a73.png"
   },
   {
     "id": "battle-alliance",
@@ -720,6 +725,7 @@
       "Release date reported as 27/28 Aug 2025.",
       "Canada console presence UNVERIFIED."
     ],
-    "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1909950/0140613381aeca94a47c0edc87d3056e059b8abc/header.jpg"
+    "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1909950/0140613381aeca94a47c0edc87d3056e059b8abc/header.jpg",
+    "logoUrl": "https://us-east-1-bandai.graphassets.com/AXzioIclSWilEjFtsMJPwz/l4e3k4SQSg236UJZlaM0"
   }
 ]

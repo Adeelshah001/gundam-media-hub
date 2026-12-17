@@ -586,6 +586,11 @@ def validate(old_ids, catalog):
         problems.append(f"entries removed: {sorted(missing)}")
     for item in catalog:
         for field in REQUIRED_FIELDS:
+            # Announced-but-undated Upcoming volumes may not have a
+            # release date, ISBN, or format yet (e.g. Zeta Gundam Define).
+            if item.get("status") == "Upcoming" and field in (
+                    "releaseDate", "isbn", "format"):
+                continue
             if item.get(field) in (None, ""):
                 problems.append(f"{item.get('id')}: empty required field {field}")
         if not isinstance(item.get("links"), list):

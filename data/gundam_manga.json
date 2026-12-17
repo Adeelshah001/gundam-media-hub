@@ -2522,5 +2522,27 @@
     "linksCheckedAt": "2026-12-17T12:48:26.204708Z",
     "availability": "available",
     "unavailableStreak": 0
+  },
+  {
+    "id": "zeta-gundam-define-vol-1",
+    "series": "Mobile Suit Zeta Gundam Define",
+    "seriesId": "zeta-gundam-define",
+    "volume": 1,
+    "title": "Mobile Suit Zeta Gundam Define, Vol. 1",
+    "creators": "Hiroyuki Kitazume",
+    "publisher": "Yen Press",
+    "releaseDate": null,
+    "originalDate": null,
+    "isbn": null,
+    "format": null,
+    "status": "Upcoming",
+    "type": "volume",
+    "links": [],
+    "notes": [
+      "Licensed by Yen Press (announced July 2026); no release date announced yet."
+    ],
+    "coverUrl": "https://yenpress.com/uploads/Mobile-Suit-Zeta-Gundam-Define-Vol-1-CNF.jpg",
+    "availability": "unknown",
+    "unavailableStreak": 0
   }
 ]

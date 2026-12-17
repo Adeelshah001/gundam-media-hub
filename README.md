@@ -8,7 +8,7 @@ Live site: https://gundam-media-hub.vercel.app
 
 ## Features
 
-- **Three catalogs:** English-language manga volumes (7 series), video games, and discs — one entry per item, with release facts from publisher and distributor pages first.
+- **Three catalogs:** English-language manga volumes (8 series), video games, and discs — one entry per item, with release facts from publisher and distributor pages first.
 - **Landing page:** pick a shelf — Manga, Video Games, or Discs — then browse flip cards with the product image and brief info; selecting a card opens full details and buy links.
 - **Flexible buy links:** each item links to whichever stores carry it — Amazon, Indigo, VIZ, Crunchyroll, and more — verified daily; a store's link is hidden when the item is confirmed unavailable there (see `check_buy_links.py`). Crunchyroll Store links are labelled subscriber-only (Mega/Ultimate membership required to shop). Amazon links are title searches, never stock evidence.
 - **Checker-gated visibility:** a card shows when the item is confirmed in stock; upcoming items show with an Upcoming badge; unknown/inconclusive items show unless confirmed unavailable; a card hides only after 2 consecutive daily checks find it unavailable everywhere (per-entry `availability` + `unavailableStreak` in the JSON).

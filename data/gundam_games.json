@@ -12,16 +12,28 @@
     "format": "Digital only",
     "status": "Upcoming",
     "type": "game",
-    "links": [],
+    "links": [
+      {
+        "store": "apple",
+        "label": "App Store",
+        "url": "https://apps.apple.com/us/app/id6809360644?mt=8",
+        "status": "unknown",
+        "reason": "unverifiable"
+      },
+      {
+        "store": "google",
+        "label": "Google Play",
+        "url": "https://play.google.com/store/apps/details?id=com.bandainamcoent.gundamblitzorder_ww",
+        "status": "unknown",
+        "reason": "unverifiable"
+      }
+    ],
     "availability": "unknown",
     "unavailableStreak": 0,
-    "releaseNote": "Announced 15 Oct 2026; closed network test 18–24 Nov 2026; no release date.",
+    "releaseNote": "Announced 15 Oct 2026; pre-registration opened worldwide 23 Dec 2026 (Canada/US App Store + Google Play); no firm release date — App Store 28 Feb 2027 is an estimate only.",
     "notes": [
       "Free-to-play idle simulation (reported).",
       "Network test (18–24 Nov 2026) open to US residents only; Canada and Mexico not included."
-    ],
-    "unverified": [
-      "Full North American launch UNVERIFIED — no release date announced and no App Store/Google Play listing found."
     ],
     "coverUrl": "https://gundam-blitzorder.ggame.jp/images/top/kv_img.webp",
     "logoUrl": "https://gundam-blitzorder.ggame.jp/images/localized/en/top/logo.webp"

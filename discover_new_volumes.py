@@ -80,10 +80,11 @@ USER_AGENT = {
 # secondary. Add an entry here (with its source in the comment) when a
 # publisher page and PRH disagree. Empty: no such conflict is known.
 PINNED = {
-    # Beltorchika Vol. 4: retailer convergence says January 2027 (UK
-    # wholesaler Jan 7 + preorder form); Indigo Canada lists the outlier
-    # Jul 2, 2027. Never let a re-read overwrite January 2027.
-    "beltorchikas-children-vol-4": {"releaseDate": "2027-01"},
+    # Beltorchika Vol. 4: slipped past January 2027; US retailers
+    # (Barnes & Noble, Books-A-Million) list Jun 22, 2027, Indigo Canada
+    # Jul 2, 2027; Denpa has no Vol. 4 page yet (checked 2026-12-28).
+    # Never let a re-read overwrite Jun 22, 2027.
+    "beltorchikas-children-vol-4": {"releaseDate": "2027-06-22"},
 }
 
 # Series-page watch: (seriesId, page URL, volume-number pattern).
